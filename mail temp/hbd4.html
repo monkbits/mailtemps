@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width"> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="x-apple-disable-message-reformatting"> 
+    <title>Happy Birthday!</title>
+
+    <style>
+        /* --- CSS ANIMATION DEFINITIONS --- */
+        @keyframes fall-clockwise {
+            0% { top: -10%; transform: rotate(0deg) translateX(0); opacity: 1;}
+            100% { top: 100%; transform: rotate(360deg) translateX(50px); opacity: 0;}
+        }
+        @keyframes fall-counterclockwise {
+            0% { top: -10%; transform: rotate(0deg) translateX(0); opacity: 1;}
+            100% { top: 100%; transform: rotate(-360deg) translateX(-50px); opacity: 0;}
+        }
+
+        /* General styles for the confetti pieces */
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 25px;
+            top: -20px;
+            opacity: 0; /* Hide initially for non-supporting clients */
+        }
+
+        /* --- ACTIVATE ANIMATION FOR SUPPORTING CLIENTS --- */
+        /* This targets Webkit browsers (Apple Mail, Chrome) */
+        @media screen and (-webkit-min-device-pixel-ratio:0) {
+            .confetti-container {
+                position: relative;
+                height: 300px; /* Adjust height of animation area */
+                overflow: hidden;
+                background-color: #ffffff; /* Ensure background matches */
+            }
+            
+            /* Define individual pieces, timings, colors, and positions */
+            .c1 { left: 5%;  background: #FFD700; animation: fall-clockwise 4s linear infinite; animation-delay: 0s; }
+            .c2 { left: 15%; background: #FF69B4; animation: fall-counterclockwise 5s linear infinite; animation-delay: 1.5s; }
+            .c3 { left: 25%; background: #00BFFF; animation: fall-clockwise 3.5s linear infinite; animation-delay: 0.5s; }
+            .c4 { left: 35%; background: #32CD32; animation: fall-counterclockwise 4.5s linear infinite; animation-delay: 2s; }
+            .c5 { left: 50%; background: #FF4500; animation: fall-clockwise 4s linear infinite; animation-delay: 1s; }
+            .c6 { left: 65%; background: #9400D3; animation: fall-counterclockwise 5.2s linear infinite; animation-delay: 0.2s; }
+            .c7 { left: 75%; background: #00CED1; animation: fall-clockwise 3.8s linear infinite; animation-delay: 1.8s; }
+            .c8 { left: 85%; background: #FF1493; animation: fall-counterclockwise 4.7s linear infinite; animation-delay: 0.8s; }
+        }
+
+        /* --- STANDARD EMAIL STYLING --- */
+        body { margin: 0; padding: 0; font-family: sans-serif; background-color: #f4f4f4; }
+        .email-container { max-width: 600px; margin: auto; background: #ffffff; }
+        .content { padding: 40px; text-align: center; position: relative; z-index: 10;}
+        h1 { color: #333; margin-bottom: 20px; }
+        p { color: #666; line-height: 1.6; }
+    </style>
+
+    </head>
+<body style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #f4f4f4;">
+    <center style="width: 100%; background-color: #f4f4f4;">
+        <div class="email-container" style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+            
+            <div class="confetti-container">
+                 <div class="confetti-piece c1"></div>
+                 <div class="confetti-piece c2"></div>
+                 <div class="confetti-piece c3"></div>
+                 <div class="confetti-piece c4"></div>
+                 <div class="confetti-piece c5"></div>
+                 <div class="confetti-piece c6"></div>
+                 <div class="confetti-piece c7"></div>
+                 <div class="confetti-piece c8"></div>
+            </div>
+
+            <div class="content">
+                <h1>Happy Birthday, [Client Name]! 🎈</h1>
+                <p>Wishing you a fantastic birthday celebration.</p>
+                <p>We value your partnership and hope the year ahead is filled with success and happiness. Enjoy your special day!</p>
+                <br>
+                <p>Best regards,<br><strong>The Team at [Your Company]</strong></p>
+            </div>
+
+        </div>
+    </center>
+</body>
+</html>

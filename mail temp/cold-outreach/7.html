@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- NEURAL SCAN ANIMATION --- */
+        @keyframes scanline {
+            0% { transform: translateY(-100px); opacity: 0; }
+            50% { opacity: 0.3; }
+            100% { transform: translateY(200px); opacity: 0; }
+        }
+        @keyframes pulse-glow {
+            0% { opacity: 0.5; }
+            50% { opacity: 1; }
+            100% { opacity: 0.5; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #000000; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #ffffff;
+        }
+
+        .container { 
+            max-width: 600px; 
+            margin: 40px auto; 
+            background-color: #050505;
+            border: 1px solid #222;
+            border-radius: 24px;
+            overflow: hidden;
+            background-image: radial-gradient(#111 1px, transparent 1px);
+            background-size: 20px 20px; /* Technical Grid Pattern */
+        }
+
+        /* --- DESIGNER HEADER --- */
+        .hero {
+            padding: 80px 50px 40px 50px;
+            position: relative;
+            border-bottom: 1px solid #222;
+            background: linear-gradient(180deg, rgba(173, 255, 47, 0.05) 0%, transparent 100%);
+        }
+
+        .scanner {
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #adff2f, transparent);
+            animation: scanline 4s linear infinite;
+            z-index: 1;
+        }
+
+        .badge {
+            font-family: 'SF Mono', monospace;
+            font-size: 11px;
+            color: #adff2f;
+            border: 1px solid rgba(173, 255, 47, 0.3);
+            padding: 4px 12px;
+            border-radius: 100px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .main-h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1;
+            margin: 0;
+            letter-spacing: -2px;
+            background: linear-gradient(to bottom, #fff, #666);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* --- CONTENT SECTION --- */
+        .body-box { padding: 50px; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 10px; right: 10px;
+            width: 6px; height: 6px;
+            background: #adff2f;
+            border-radius: 50%;
+            animation: pulse-glow 2s infinite;
+        }
+
+        .p-text {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #ccc;
+            margin-bottom: 24px;
+        }
+
+        .highlight { color: #adff2f; font-weight: 600; }
+
+        /* --- BUTTON DESIGN --- */
+        .btn-wrapper { margin-top: 40px; }
+        .btn-cyber {
+            background: #ffffff;
+            color: #000000 !important;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-weight: 800;
+            border-radius: 12px;
+            display: inline-block;
+            box-shadow: 0 0 20px rgba(173, 255, 47, 0.2);
+            transition: 0.3s;
+        }
+
+        .footer {
+            padding: 40px 50px;
+            background: #000;
+            border-top: 1px solid #222;
+            font-family: 'SF Mono', monospace;
+            font-size: 10px;
+            color: #444;
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <div class="scanner"></div>
+            <div class="badge">Ankur Goyal / Core Systems</div>
+            <h1 class="main-h1">Precision<br>Over<br>Volume.</h1>
+        </div>
+
+        <div class="body-box">
+            <p class="p-text">Hi [Client Name],</p>
+            
+            <p class="p-text">Standard IT solutions are built for the average company. But you aren't running an average operation.</p>
+            
+            <div class="glass-card">
+                <div style="font-family: monospace; color: #adff2f; font-size: 12px; margin-bottom: 10px;">// LOG_ANALYSIS_INITIATED</div>
+                <div style="font-size: 15px; line-height: 1.6;">
+                    System audits suggest that <strong>[Client Company]</strong> is currently losing 18% of its compute efficiency to legacy architectural debt.
+                </div>
+            </div>
+
+            <p class="p-text">I specialize in <span class="highlight">Architectural Refactoring</span>—stripping away the bloat to leave only the performance. No "vender-lock," no monthly subscriptions, just pure engineering.</p>
+
+            <div class="btn-wrapper">
+                <a href="#" class="btn-cyber">Initialize Review</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div>&copy; 2026 ADVISORY</div>
+            <div>STABLE_RELEASE_V.4.0</div>
+        </div>
+    </div>
+</body>
+</html>

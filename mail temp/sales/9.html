@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- ODOMETER ANIMATION --- */
+        @keyframes count-up {
+            0% { content: "00%"; }
+            20% { content: "24%"; }
+            40% { content: "56%"; }
+            60% { content: "89%"; }
+            100% { content: "100%"; }
+        }
+        
+        body { margin: 0; padding: 20px; background-color: #f0f2f5; font-family: 'Inter', sans-serif; }
+        
+        /* Main Gmail-Sized Card */
+        .card {
+            max-width: 580px;
+            height: 420px; /* Fixed height for Gmail view-box */
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #000;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Section: The Pitch */
+        .top-deck {
+            padding: 30px;
+            background: #ffffff;
+            flex-grow: 1;
+            position: relative;
+        }
+
+        .perf-badge {
+            position: absolute;
+            top: 30px; right: 30px;
+            font-family: monospace;
+            font-size: 14px;
+            font-weight: 800;
+            color: #2563eb;
+        }
+        .perf-badge::after {
+            content: "00%";
+            animation: count-up 2s steps(1) forwards;
+        }
+
+        .label {
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 800;
+            color: #94a3b8;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 38px;
+            font-weight: 900;
+            line-height: 0.9;
+            margin: 0;
+            letter-spacing: -2px;
+            color: #000;
+        }
+
+        .teaser {
+            font-size: 16px;
+            color: #475569;
+            margin-top: 15px;
+            line-height: 1.4;
+            max-width: 320px;
+        }
+
+        /* Bottom Section: The Specs */
+        .bottom-deck {
+            background: #000;
+            color: #fff;
+            display: flex;
+            padding: 20px 30px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .spec-item {
+            text-align: left;
+        }
+
+        .spec-val {
+            display: block;
+            font-family: monospace;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .spec-lab {
+            font-size: 9px;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-btn {
+            background: #ffffff;
+            color: #000 !important;
+            padding: 12px 20px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+        }
+
+        .watermark {
+            position: absolute;
+            bottom: -20px; right: 10px;
+            font-size: 60px;
+            font-weight: 900;
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="top-deck">
+            <div class="perf-badge">PERF_INDEX: </div>
+            <span class="label">Managed Web Architecture</span>
+            <h1>The Site.<br>The Server.<br>Sorted.</h1>
+            <p class="teaser">
+                I build your high-performance website and manage the entire stack. You focus on the business; I handle the uptime.
+            </p>
+            <div class="watermark">ANKUR</div>
+        </div>
+
+        <div class="bottom-deck">
+            <div class="spec-item">
+                <span class="spec-lab">Deployment</span>
+                <span class="spec-val">CUSTOM_BUILD</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-lab">Management</span>
+                <span class="spec-val">24/7_ACTIVE</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-lab">Latency</span>
+                <span class="spec-val">&lt; 1.0s</span>
+            </div>
+            <a href="#" class="cta-btn">Claim Slot</a>
+        </div>
+    </div>
+</body>
+</html>

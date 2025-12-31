@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AG ADVISORY | Infrastructure Command</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+
+        :root {
+            --carbon: #050505;
+            --neon: #00f2ff;
+            --slate: #1a1a1a;
+            --saffron: #FF9933;
+            --green: #138808;
+            --border: rgba(0, 242, 255, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--carbon); color: #fff; font-family: 'Space Grotesk', sans-serif; overflow-x: hidden; }
+
+        /* --- THE GRID BACKGROUND --- */
+        .bg-grid {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-image: linear-gradient(var(--border) 1px, transparent 1px),
+                              linear-gradient(90deg, var(--border) 1px, transparent 1px);
+            background-size: 60px 60px; z-index: -1;
+            mask-image: radial-gradient(circle at center, black, transparent 80%);
+        }
+
+        /* --- TOP NAV: THE STATUS BAR --- */
+        nav {
+            padding: 20px 5%; display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100;
+        }
+        .status-indicator { display: flex; align-items: center; gap: 10px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--neon); }
+        .pulse-dot { width: 8px; height: 8px; background: var(--neon); border-radius: 50%; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.2); } 100% { opacity: 1; transform: scale(1); } }
+
+        /* --- HERO: THE DEPLOYMENT --- */
+        .hero { height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 5%; }
+        .republic-tag { color: var(--saffron); font-size: 12px; font-weight: 700; letter-spacing: 5px; margin-bottom: 20px; text-transform: uppercase; }
+        
+        h1 { font-size: clamp(3rem, 12vw, 8rem); font-weight: 700; line-height: 0.85; letter-spacing: -0.05em; margin-bottom: 30px; 
+             background: linear-gradient(to bottom, #fff 60%, var(--neon)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .hero-sub { max-width: 600px; color: #888; font-size: 1.1rem; margin-bottom: 40px; }
+
+        .btn-glitch {
+            padding: 20px 40px; background: transparent; color: var(--neon); border: 1px solid var(--neon);
+            text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; position: relative; transition: 0.3s;
+        }
+        .btn-glitch:hover { background: var(--neon); color: var(--carbon); box-shadow: 0 0 30px var(--neon); }
+
+        /* --- BENTO COMMAND CENTER --- */
+        .bento-wrap { padding: 100px 5%; max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .bento-item { background: var(--slate); border: 1px solid var(--border); padding: 40px; border-radius: 2px; position: relative; overflow: hidden; }
+        .bento-item h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--neon); }
+        .bento-item p { color: #aaa; font-size: 0.9rem; line-height: 1.6; }
+        .item-accent { position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: linear-gradient(90deg, var(--saffron), #fff, var(--green)); opacity: 0.6; }
+
+        /* --- PRICING PROTOCOL --- */
+        .pricing-section { padding: 100px 5%; background: rgba(0,0,0,0.5); }
+        .price-table { width: 100%; border-collapse: collapse; margin-top: 50px; }
+        .price-table th, .price-table td { padding: 30px; text-align: left; border-bottom: 1px solid var(--border); }
+        .price-table th { color: #555; font-size: 12px; letter-spacing: 2px; }
+        .plan-name { font-size: 1.8rem; font-weight: 700; }
+        .plan-price { font-size: 1.5rem; color: var(--neon); }
+
+        footer { padding: 60px 5%; border-top: 1px solid var(--border); text-align: center; }
+        .footer-cin { font-family: monospace; font-size: 12px; color: #444; letter-spacing: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+
+    <nav>
+        <div class="status-indicator"><div class="pulse-dot"></div> System Status: Optimal</div>
+        <div style="font-weight: 700; font-size: 14px;">ANKUR GOYAL // PVT LTD</div>
+        <a href="mailto:your@email.com" class="status-indicator" style="text-decoration: none; border: 1px solid #333; padding: 5px 15px;">Inquiry</a>
+    </nav>
+
+    <header class="hero">
+        <span class="republic-tag">Republic Day • 2026</span>
+        <h1>BUILDING<br>SOVEREIGN IT.</h1>
+        <p class="hero-sub">We deploy elite digital infrastructure for the next generation of Indian enterprise. Managed, secure, and legally verified.</p>
+        <a href="#services" class="btn-glitch">Initialize Protocol</a>
+    </header>
+
+    <div class="bento-wrap" id="services">
+        <div class="bento-item" style="grid-column: span 2;">
+            <div class="item-accent"></div>
+            <h3>Autonomous Ops</h3>
+            <p>24/7 server monitoring with automated redundancy. We ensure your business is awake even when you are not.</p>
+        </div>
+        <div class="bento-item">
+            <h3>Web Assets</h3>
+            <p>Custom-coded web architectures that prioritize performance and conversion metrics.</p>
+        </div>
+        <div class="bento-item">
+            <h3>IT Security</h3>
+            <p>Comprehensive audits and cybersecurity hardening for B2B environments.</p>
+        </div>
+        <div class="bento-item" style="grid-column: span 2;">
+            <div class="item-accent"></div>
+            <h3>Registered Accountability</h3>
+            <p>Private Limited status ensures institutional trust and professional delivery standards for high-value contracts.</p>
+        </div>
+    </div>
+
+    <section class="pricing-section">
+        <div style="text-align: center;">
+            <span class="status-indicator" style="justify-content: center;">Pricing Schedule</span>
+            <h2 style="font-size: 3rem; margin-top: 10px;">Select Tier</h2>
+        </div>
+        <table class="price-table">
+            <thead>
+                <tr><th>MODULE</th><th>SERVICE TYPE</th><th>INVESTMENT</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="plan-name">Direct Launch</td>
+                    <td>Web Engineering + 1Yr Support</td>
+                    <td class="plan-price">₹45,000</td>
+                </tr>
+                <tr>
+                    <td class="plan-name" style="color: var(--neon);">Managed Core</td>
+                    <td>Full IT Ops + Active Management</td>
+                    <td class="plan-price">₹12,000/mo</td>
+                </tr>
+                <tr>
+                    <td class="plan-name">Enterprise</td>
+                    <td>Bespoke Cloud + Global Infrastructure</td>
+                    <td class="plan-price">Custom Quote</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <div class="footer-cin">ANKUR GOYAL ADVISORY PVT LTD // CIN: [U12345DL2026PTC000000]</div>
+        <p style="margin-top: 20px; font-size: 10px; color: #333; letter-spacing: 2px;">CELEBRATING DIGITAL INDIA // JANUARY 26, 2026</p>
+    </footer>
+
+</body>
+</html>

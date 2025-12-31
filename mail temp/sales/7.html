@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE SENTINEL ANIMATION --- */
+        @keyframes sentinel-path {
+            0% { top: 0; left: 0; }
+            25% { top: 0; left: 100%; }
+            50% { top: 100%; left: 100%; }
+            75% { top: 100%; left: 0; }
+            100% { top: 0; left: 0; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #000;
+        }
+
+        .canvas {
+            max-width: 650px;
+            margin: 50px auto;
+            position: relative;
+            padding: 80px 40px;
+            border-left: 1px solid #000; /* The Floating Axis */
+        }
+
+        /* The Tracing Square */
+        .sentinel {
+            position: absolute;
+            width: 8px; height: 8px;
+            background: #000;
+            z-index: 100;
+            margin-left: -4px; /* Center on the border line */
+            animation: sentinel-path 12s infinite linear;
+        }
+
+        .category-tag {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #000;
+            margin-bottom: 60px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 80px;
+            font-weight: 900;
+            line-height: 0.8;
+            letter-spacing: -6px;
+            margin: 0 0 60px 0;
+            color: #000;
+        }
+
+        .summary {
+            font-size: 24px;
+            font-weight: 300;
+            line-height: 1.4;
+            color: #666;
+            margin-bottom: 50px;
+            max-width: 400px;
+        }
+
+        .detail-grid {
+            display: table;
+            width: 100%;
+            margin-top: 60px;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 30px;
+        }
+
+        .detail-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+        }
+
+        .detail-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .detail-val {
+            font-size: 15px;
+            color: #000;
+            line-height: 1.6;
+            padding-right: 30px;
+        }
+
+        /* --- THE UNDERSTATED CALL TO ACTION --- */
+        .cta-container {
+            margin-top: 80px;
+        }
+
+        .text-link {
+            font-size: 16px;
+            font-weight: 700;
+            color: #000;
+            text-decoration: none;
+            border-bottom: 2px solid #000;
+            padding-bottom: 5px;
+        }
+
+        .footer {
+            margin-top: 120px;
+            font-family: monospace;
+            font-size: 10px;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+    <div class="canvas">
+        <div class="sentinel"></div>
+        
+        <span class="category-tag">Full-Stack Advisory</span>
+        
+        <h1>Build.<br>Manage.<br>Evolve.</h1>
+
+        <div class="summary">
+            A website that stays the same is a website that is dying. I provide <strong>infinite evolution</strong> for [Client Company].
+        </div>
+
+        <div class="detail-grid">
+            <div class="detail-col">
+                <span class="detail-label">01 / The Build</span>
+                <span class="detail-val">High-precision code optimized for search and speed.</span>
+            </div>
+            <div class="detail-col">
+                <span class="detail-label">02 / The Management</span>
+                <span class="detail-val">Active monitoring and iterative updates. Every day.</span>
+            </div>
+        </div>
+
+        <div class="cta-container">
+            <a href="#" class="text-link">Inquiry: Request System Audit &rarr;</a>
+        </div>
+
+        <div class="footer">
+            AG SYSTEMS // NEW DELHI // 28.57° N, 77.23° E
+        </div>
+    </div>
+</body>
+</html>

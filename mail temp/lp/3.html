@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AG ADVISORY | PVT LTD</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+
+        :root {
+            --neon-blue: #00f2ff;
+            --deep-navy: #000033;
+            --carbon: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--carbon);
+            color: #fff;
+            font-family: 'Space Grotesk', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- THE BACKGROUND GRID --- */
+        .bg-grid {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: linear-gradient(var(--border) 1px, transparent 1px),
+                              linear-gradient(90deg, var(--border) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -1;
+            mask-image: radial-gradient(circle at center, black, transparent 80%);
+        }
+
+        /* --- NAV --- */
+        nav {
+            padding: 25px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(20px);
+            position: sticky; top: 0; z-index: 100;
+        }
+
+        .status-pill {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 5px 12px;
+            border: 1px solid var(--neon-blue);
+            color: var(--neon-blue);
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .blink {
+            width: 6px; height: 6px;
+            background: var(--neon-blue);
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+
+        /* --- HERO --- */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 5%;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 10vw, 8rem);
+            font-weight: 700;
+            line-height: 0.85;
+            letter-spacing: -0.04em;
+            background: linear-gradient(to bottom, #fff 50%, #444);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #888;
+            max-width: 600px;
+            margin: 30px 0;
+            font-weight: 300;
+        }
+
+        .cta-btn {
+            padding: 20px 40px;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            position: relative;
+        }
+
+        .cta-btn:hover {
+            background: var(--neon-blue);
+            box-shadow: 0 0 50px rgba(0, 242, 255, 0.4);
+        }
+
+        /* --- BENTO SECTION --- */
+        .bento-section {
+            padding: 100px 5%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 250px);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .bento-card {
+            background: var(--glass);
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            transition: 0.3s;
+        }
+
+        .bento-card:hover { border-color: #fff; background: rgba(255,255,255,0.05); }
+
+        .bento-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .bento-card p { color: #666; font-size: 0.9rem; }
+
+        .big { grid-column: span 2; }
+
+        /* --- REPUBLIC DAY ACCENT --- */
+        .republic-accent {
+            position: fixed;
+            left: 0; bottom: 0; width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, #FF9933, #fff, #138808);
+            z-index: 1000;
+        }
+
+        footer {
+            padding: 100px 5% 50px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .footer-logo { font-size: 2rem; font-weight: 700; margin-bottom: 20px; }
+        .footer-cin { font-family: monospace; color: #444; font-size: 12px; letter-spacing: 4px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+    <div class="republic-accent"></div>
+
+    <nav>
+        <div class="status-pill"><div class="blink"></div> System Live</div>
+        <div class="footer-cin">ANKUR GOYAL ADVISORY PVT LTD</div>
+        <a href="mailto:your@email.com" class="status-pill" style="border-color: #fff; color: #fff; text-decoration: none;">Inquiry</a>
+    </nav>
+
+    <section class="hero">
+        <h1>WE BUILD.<br>WE MANAGE.</h1>
+        <p>A full-stack infrastructure partner for modern companies. We handle the code, the servers, and the security. You handle the business.</p>
+        <a href="mailto:your@email.com?subject=B2B Partnership" class="cta-btn">Initialize Connection</a>
+    </section>
+
+    <section class="bento-section">
+        <div class="bento-card big">
+            <h3>Website Engineering</h3>
+            <p>High-speed, SEO-optimized custom builds that outperform your competition.</p>
+        </div>
+        <div class="bento-card">
+            <h3>24/7 Ops</h3>
+            <p>Constant monitoring and daily updates.</p>
+        </div>
+        <div class="bento-card">
+            <h3>IT Strategy</h3>
+            <p>Corporate email, cloud, and security.</p>
+        </div>
+        <div class="bento-card big">
+            <h3>Pvt Ltd Trust</h3>
+            <p>Fully registered legal entity providing enterprise-grade accountability.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">AG // ADVISORY</div>
+        <div class="footer-cin">CIN: [U12345DL2026PTC000000]</div>
+        <p style="margin-top: 40px; color: #333; font-size: 10px;">CELEBRATING THE DIGITAL PROGRESS OF INDIA // JAN 26, 2026</p>
+    </footer>
+
+</body>
+</html>

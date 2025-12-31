@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- SIGNAL PULSE ANIMATION --- */
+        @keyframes signal-grow {
+            0%, 100% { height: 10px; opacity: 0.3; }
+            50% { height: 60px; opacity: 1; }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #ffffff; font-family: 'Inter', sans-serif; }
+
+        .service-ticket {
+            max-width: 620px;
+            height: 280px; /* Extremely compact for instant view */
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex;
+            background: #fff;
+            position: relative;
+        }
+
+        /* LEFT: THE SIGNAL BAR */
+        .signal-bar {
+            width: 4px;
+            background: #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .signal-active {
+            width: 2px;
+            background: #2563eb;
+            animation: signal-grow 2s infinite ease-in-out;
+        }
+
+        /* CENTER: THE CONTENT SPLIT */
+        .main-content {
+            flex-grow: 1;
+            display: flex;
+        }
+
+        .col {
+            width: 50%;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .col-left {
+            border-right: 1px solid #000;
+        }
+
+        .col-right {
+            background: #fafafa;
+        }
+
+        .tag {
+            font-family: monospace;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #94a3b8;
+        }
+
+        h2 {
+            font-size: 26px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 0 0 10px 0;
+            letter-spacing: -1px;
+        }
+
+        .desc {
+            font-size: 13px;
+            line-height: 1.4;
+            color: #475569;
+        }
+
+        /* THE ACTION INDICATOR */
+        .action-node {
+            position: absolute;
+            left: 50%; top: 50%;
+            transform: translate(-50%, -50%);
+            width: 30px; height: 30px;
+            background: #000;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+            border: 4px solid #fff;
+        }
+
+        .footer-tag {
+            position: absolute;
+            bottom: 10px; right: 20px;
+            font-family: monospace;
+            font-size: 8px;
+            color: #cbd5e1;
+        }
+
+        .cta-link {
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            color: #2563eb !important;
+            text-transform: uppercase;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="service-ticket">
+        <div class="signal-bar">
+            <div class="signal-active"></div>
+        </div>
+
+        <div class="main-content">
+            <div class="col col-left">
+                <span class="tag">The Problem</span>
+                <h2>Stale Architecture.</h2>
+                <p class="desc">High latency and unmanaged tech debt slowing your growth.</p>
+            </div>
+
+            <div class="action-node">→</div>
+
+            <div class="col col-right">
+                <span class="tag">The Solution</span>
+                <h2>Managed Velocity.</h2>
+                <p class="desc">Expert build + 24/7 technical oversight by Ankur Goyal.</p>
+                <a href="#" class="cta-link">Request Audit</a>
+            </div>
+        </div>
+
+        <div class="footer-tag">AG_SYS_REF_01.2026</div>
+    </div>
+</body>
+</html>

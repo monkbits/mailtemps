@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE GLOWING PATH ANIMATION --- */
+        @keyframes border-glow {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #fcfcfc; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1a1a1a;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 50px auto;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #eeeeee;
+        }
+
+        /* Moving Light Beam at the very top */
+        .light-path-container {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 2px;
+            background: #f0f0f0;
+            overflow: hidden;
+        }
+        .light-beam {
+            position: absolute;
+            height: 100%; width: 150px;
+            background: linear-gradient(90deg, transparent, #000, transparent);
+            animation: border-glow 6s infinite linear;
+        }
+
+        /* --- ASYMMETRICAL GRID --- */
+        .grid-layout {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        /* Sidebar Branding */
+        .sidebar {
+            display: table-cell;
+            width: 80px;
+            vertical-align: top;
+            padding: 60px 20px;
+            border-right: 1px solid #f0f0f0;
+            text-align: center;
+        }
+
+        .vertical-text {
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: 11px;
+            font-weight: 800;
+            color: #999;
+            transform: rotate(180deg);
+        }
+
+        /* Main Content Body */
+        .main-content {
+            display: table-cell;
+            padding: 60px 60px 80px 60px;
+            vertical-align: top;
+        }
+
+        .pre-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #c4a47c; /* Subtle Bronze/Gold accent */
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 44px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 0 0 40px 0;
+            letter-spacing: -2px;
+            color: #000;
+        }
+
+        .message {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .message strong {
+            color: #000;
+        }
+
+        /* The "Minimalist" Link */
+        .action-link {
+            display: inline-block;
+            margin-top: 40px;
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            color: #000;
+            border-bottom: 2px solid #000;
+            padding-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 10px;
+            color: #bbb;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Mobile Adjustments */
+        @media screen and (max-width: 600px) {
+            .sidebar { display: none; }
+            .main-content { padding: 40px 30px; }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="light-path-container">
+            <div class="light-beam"></div>
+        </div>
+
+        <div class="grid-layout">
+            <div class="sidebar">
+                <div class="vertical-text">ANKUR GOYAL ADVISORY</div>
+            </div>
+
+            <div class="main-content">
+                <span class="pre-title">Strategic Architecture</span>
+                <h1>Eliminate the <br>bottleneck.</h1>
+
+                <div class="message">
+                    <p>Hi [Client Name],</p>
+                    
+                    <p>Performance isn't just about speed—it's about <strong>predictability</strong>. As [Client Company] continues to scale, the complexity of your systems shouldn't grow at the same rate as your revenue.</p>
+                    
+                    <p>I specialize in <strong>systemic simplification</strong>. I help firms like yours strip away the technical overhead that quietly drains profit and engineering morale.</p>
+
+                    <p>I am looking to take on one high-impact infrastructure project this quarter. If you're ready to modernize your core, let's talk.</p>
+                </div>
+
+                <a href="#" class="action-link">Start a Conversation &rarr;</a>
+
+                <div class="footer">
+                    PRIVATE // NEW DELHI // 2026
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

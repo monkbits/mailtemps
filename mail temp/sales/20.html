@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- REGISTRY VERIFICATION ANIMATION --- */
+        @keyframes registry-pulse {
+            0% { opacity: 0.3; }
+            50% { opacity: 1; color: #000; }
+            100% { opacity: 0.3; }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f8fafc; font-family: 'Inter', -apple-system, sans-serif; }
+
+        .corporate-frame {
+            max-width: 580px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* Top Institutional Bar */
+        .top-id-strip {
+            padding: 15px 40px;
+            background: #fcfcfc;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cin-label {
+            font-family: monospace;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #94a3b8;
+            animation: registry-pulse 3s infinite;
+        }
+
+        /* Main Body */
+        .header { padding: 50px 40px 10px 40px; }
+        
+        .comp-tag {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #2563eb;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 { font-size: 38px; font-weight: 900; line-height: 1; margin: 0; color: #000; letter-spacing: -1.5px; }
+
+        .briefing-content { padding: 40px; }
+
+        .b2b-message {
+            font-size: 17px;
+            line-height: 1.6;
+            color: #334155;
+            margin-bottom: 40px;
+        }
+
+        .service-summary {
+            background: #f9fafb;
+            padding: 25px;
+            border-left: 3px solid #000;
+            margin-bottom: 40px;
+        }
+
+        .service-summary b { display: block; font-size: 15px; margin-bottom: 5px; color: #000; }
+        .service-summary span { font-size: 14px; color: #64748b; }
+
+        /* B2B Action */
+        .action-area { padding: 0 40px 50px 40px; }
+
+        .cta-corporate {
+            display: block;
+            background: #000000;
+            color: #ffffff !important;
+            text-align: center;
+            padding: 20px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .official-footer {
+            padding: 20px 40px;
+            border-top: 1px solid #eee;
+            font-size: 10px;
+            color: #94a3b8;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="corporate-frame">
+        <div class="top-id-strip">
+            <span class="cin-label">REG_TYPE: PRIVATE_LIMITED</span>
+            <span class="cin-label" style="color: #22c55e;">STATUS: VERIFIED_ENTITY</span>
+        </div>
+
+        <div class="header">
+            <span class="comp-tag">Corporate Outreach</span>
+            <h1>Infrastructure<br>Partnership.</h1>
+        </div>
+
+        <div class="briefing-content">
+            <div class="b2b-message">
+                To the Management at <strong>[Client Company]</strong>,<br><br>
+                We are a registered Private Limited company specializing in end-to-end digital systems. Our firm is ready to take full ownership of your web presence and IT operations.
+            </div>
+
+            <div class="service-summary">
+                <b>01. COMPLETE WEB BUILD</b>
+                <span>We design and build your professional corporate website.</span>
+            </div>
+            
+            <div class="service-summary" style="margin-bottom: 0;">
+                <b>02. FULL-STACK MANAGEMENT</b>
+                <span>We manage your site and all IT services 24/7 so your team doesn't have to.</span>
+            </div>
+        </div>
+
+        <div class="action-area">
+            <a href="mailto:yourname@email.com?subject=B2B Inquiry: Web Infrastructure" class="cta-corporate">Request Partnership Briefing</a>
+        </div>
+
+        <div class="official-footer">
+            ANKUR GOYAL ADVISORY PRIVATE LIMITED // CIN: [YOUR_CIN_HERE] // INDIA
+        </div>
+    </div>
+</body>
+</html>

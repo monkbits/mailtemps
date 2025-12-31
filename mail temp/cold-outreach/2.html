@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <style>
+        /* --- HIGH-END DATA-SPARK ANIMATION --- */
+        @keyframes drift {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+            20% { opacity: 1; }
+            100% { transform: translateY(150px) rotate(720deg); opacity: 0; }
+        }
+
+        .header-box {
+            position: relative;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            height: 140px;
+            overflow: hidden;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Create multiple particles with different properties */
+        .p { position: absolute; top: -20px; border-radius: 2px; opacity: 0; }
+
+        @media screen and (-webkit-min-device-pixel-ratio:0) {
+            .p1 { left: 15%; width: 6px; height: 6px; background: #10b981; animation: drift 4s infinite ease-in; }
+            .p2 { left: 35%; width: 4px; height: 12px; background: #3b82f6; animation: drift 5s infinite ease-in; animation-delay: 1s; }
+            .p3 { left: 55%; width: 8px; height: 2px; background: #f59e0b; animation: drift 3.5s infinite ease-in; animation-delay: 0.5s; }
+            .p4 { left: 75%; width: 5px; height: 5px; background: #10b981; animation: drift 6s infinite ease-in; animation-delay: 2s; }
+            .p5 { left: 85%; width: 3px; height: 10px; background: #3b82f6; animation: drift 4.5s infinite ease-in; animation-delay: 1.5s; }
+            .p6 { left: 25%; width: 6px; height: 6px; background: #ffffff; animation: drift 5.5s infinite ease-in; animation-delay: 0.2s; }
+        }
+
+        /* --- UI STYLING --- */
+        body { margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f1f5f9; }
+        .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .content { padding: 40px; color: #1e293b; }
+        .logo-text { color: #ffffff; font-size: 28px; font-weight: 800; letter-spacing: -1px; z-index: 10; position: relative; }
+        .logo-text span { color: #10b981; }
+        
+        h2 { font-size: 22px; color: #0f172a; margin-top: 0; }
+        p { line-height: 1.6; font-size: 16px; color: #475569; }
+        
+        .cta-button {
+            display: inline-block;
+            background: #10b981;
+            color: #ffffff !important;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            margin: 20px 0;
+            box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);
+        }
+
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #94a3b8; }
+        .stat-box { border-left: 4px solid #10b981; background: #f8fafc; padding: 15px; margin: 20px 0; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-box">
+            <div class="p p1"></div><div class="p p2"></div><div class="p p3"></div>
+            <div class="p p4"></div><div class="p p5"></div><div class="p p6"></div>
+            <div class="logo-text">ENER<span>LOGS</span></div>
+        </div>
+
+        <div class="content">
+            <h2>Stop hunting through logs. Start seeing results.</h2>
+            
+            <p>Hi [Client Name],</p>
+            
+            <p>Most IT leaders we talk to are drowning in logs but starving for insights. You're likely collecting millions of data points, but how much of that is actually helping you <strong>reduce costs</strong> or <strong>prevent downtime</strong>?</p>
+
+            <div class="stat-box">
+                "We helped our last partner identify a 22% inefficiency in their cloud compute spend within the first 14 days of integration."
+            </div>
+            
+            <p>At <strong>Enerlogs Analytics</strong>, we’ve built a logic engine that strips away the noise. We don't just store your logs; we translate them into a real-time financial and operational roadmap.</p>
+
+            <a href="#" class="cta-button">View the Enerlogs Dashboard</a>
+
+            <p>Do you have 10 minutes next week for a quick screen-share? I'd love to show you exactly how we can give your team those hours back.</p>
+
+            <p>Best,<br>
+            <strong>[Your Name]</strong><br>
+            <span style="font-size: 14px;">Enerlogs Analytics | <em>Data that Works.</em></span></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Enerlogs Analytics <br>
+        If you'd prefer not to receive these, <a href="#" style="color: #94a3b8;">unsubscribe here</a>.
+    </div>
+</body>
+</html>

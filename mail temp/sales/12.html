@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- BLINKING CURSOR ANIMATION --- */
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f1f1f1; font-family: 'Inter', sans-serif; }
+
+        .manifest-card {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #000;
+            position: relative;
+            box-shadow: 15px 15px 0px rgba(0,0,0,0.05);
+        }
+
+        /* HEADER SECTION */
+        .manifest-header {
+            padding: 30px;
+            border-bottom: 2px dashed #000;
+            background: #fafafa;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            font-family: monospace;
+            font-size: 10px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cursor { display: inline-block; width: 6px; height: 10px; background: #000; animation: blink 1s infinite; }
+
+        h1 { font-size: 32px; font-weight: 900; margin: 0; letter-spacing: -1px; text-transform: uppercase; }
+
+        /* LINE ITEMS SECTION */
+        .manifest-items { padding: 30px; }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .item-label { font-size: 14px; font-weight: 700; color: #000; }
+        .item-desc { font-size: 12px; color: #666; text-align: right; max-width: 200px; }
+
+        /* THE TEAR-OFF FOOTER */
+        .manifest-footer {
+            padding: 30px;
+            background: #000;
+            color: #fff;
+            text-align: center;
+        }
+
+        .cta-button {
+            display: block;
+            background: #fff;
+            color: #000 !important;
+            padding: 15px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-note {
+            font-family: monospace;
+            font-size: 9px;
+            margin-top: 15px;
+            color: #555;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="manifest-card">
+        <div class="manifest-header">
+            <div class="status-row">
+                <span>SERVICE: WEB_MANAGEMENT</span>
+                <span>STATUS: READY <span class="cursor"></span></span>
+            </div>
+            <h1>Your Digital<br>Infrastructure.</h1>
+        </div>
+
+        <div class="manifest-items">
+            <div class="item">
+                <span class="item-label">01. THE BUILD</span>
+                <span class="item-desc">High-performance custom website architecture.</span>
+            </div>
+            <div class="item">
+                <span class="item-label">02. THE HOST</span>
+                <span class="item-desc">Secure, enterprise-grade cloud deployment.</span>
+            </div>
+            <div class="item">
+                <span class="item-label">03. THE OPS</span>
+                <span class="item-desc">24/7 technical management & updates.</span>
+            </div>
+        </div>
+
+        <div class="manifest-footer">
+            <a href="#" class="cta-button">Initialize Setup</a>
+            <div class="footer-note">ANKUR GOYAL ADVISORY // NO SCROLL REQUIRED</div>
+        </div>
+    </div>
+</body>
+</html>

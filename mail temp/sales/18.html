@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- FOCUS SPOTLIGHT ANIMATION --- */
+        @keyframes spotlight {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.1); }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f0f0f0; font-family: 'Inter', -apple-system, sans-serif; }
+
+        .premium-card {
+            max-width: 520px;
+            margin: 0 auto;
+            background: #000000;
+            color: #ffffff;
+            padding: 60px 50px;
+            position: relative;
+            text-align: left;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+        }
+
+        /* The Glow Background */
+        .glow {
+            position: absolute;
+            top: -50px; right: -50px;
+            width: 300px; height: 300px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: spotlight 4s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        .tag {
+            font-family: monospace;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 0 0 30px 0;
+            letter-spacing: -2px;
+        }
+
+        .simple-message {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #bbb;
+            margin-bottom: 50px;
+        }
+
+        .simple-message b { color: #fff; }
+
+        /* THE BUTTON */
+        .cta-pill {
+            display: inline-block;
+            background: #ffffff;
+            color: #000000 !important;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 2px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-family: monospace;
+            font-size: 9px;
+            color: #444;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="premium-card">
+        <div class="glow"></div>
+        
+        <span class="tag">Direct Proposal</span>
+        
+        <h1>One Stop.<br>One Site.</h1>
+
+        <div class="simple-message">
+            Your business needs a great website. <br><br>
+            <b>I will build it for you.</b><br>
+            <b>I will manage it for you.</b><br><br>
+            You focus on your work. I handle the technology.
+        </div>
+
+        <a href="mailto:yourname@email.com?subject=Let's build a website" class="cta-pill">Reply "YES" to Start</a>
+
+        <div class="footer">
+            ANKUR GOYAL // WEB & IT SOLUTIONS // 2026
+        </div>
+    </div>
+</body>
+</html>

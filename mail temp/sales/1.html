@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE STATUS PULSE ANIMATION --- */
+        @keyframes success-glow {
+            0% { box-shadow: 0 0 0 0px rgba(34, 197, 94, 0.4); }
+            100% { box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #f8fafc; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1e293b;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* --- THE HEADER BAR --- */
+        .header-bar {
+            padding: 40px;
+            background: #000;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            font-family: monospace;
+            font-size: 11px;
+            color: #22c55e;
+        }
+
+        .pulse-dot {
+            width: 8px; height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            margin-right: 10px;
+            animation: success-glow 2s infinite;
+        }
+
+        .title-area {
+            padding: 50px 50px 30px 50px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        /* --- SALES MODULES --- */
+        .module-grid {
+            padding: 0 50px 40px 50px;
+        }
+
+        .tile {
+            background: #fbfcfe;
+            border: 1px solid #edf2f7;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .tile-icon {
+            width: 40px; height: 40px;
+            background: #f1f5f9;
+            border-radius: 8px;
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .tile-content b {
+            display: block;
+            font-size: 14px;
+            color: #000;
+        }
+
+        .tile-content span {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .body-text {
+            padding: 0 50px 40px 50px;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #475569;
+        }
+
+        .cta-btn {
+            display: block;
+            background: #22c55e;
+            color: #fff !important;
+            text-align: center;
+            padding: 20px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 12px;
+            margin: 0 50px 40px 50px;
+        }
+
+        .footer {
+            padding: 30px;
+            background: #fafafa;
+            text-align: center;
+            font-size: 11px;
+            color: #94a3b8;
+            border-top: 1px solid #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-bar">
+            <div style="font-weight: 800; letter-spacing: 2px;">ANKUR GOYAL</div>
+            <div class="status-badge">
+                <div class="pulse-dot"></div> SALES_PROVISIONING_ACTIVE
+            </div>
+        </div>
+
+        <div class="title-area">
+            <h1>Welcome to the<br>Front Line.</h1>
+        </div>
+
+        <div class="body-text">
+            Hi [Salesman Name],<br><br>
+            We don't just sell systems; we architect growth. You’ve been selected because you understand the technical depth of our advisory. Below is your initialization sequence.
+        </div>
+
+        <div class="module-grid">
+            <div class="tile">
+                <div class="tile-icon">01</div>
+                <div class="tile-content">
+                    <b>Sales Playbook</b>
+                    <span>Review our core messaging and technical USP.</span>
+                </div>
+            </div>
+            <div class="tile">
+                <div class="tile-icon">02</div>
+                <div class="tile-content">
+                    <b>CRM Credentials</b>
+                    <span>Your Hubspot access is live. Check your inbox.</span>
+                </div>
+            </div>
+            <div class="tile">
+                <div class="tile-icon">03</div>
+                <div class="tile-content">
+                    <b>Territory Mapping</b>
+                    <span>Your primary focus: Enterprise Architecture leads.</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="cta-btn">Access Onboarding Dashboard</a>
+
+        <div class="footer">
+            CONFIDENTIAL INTERNAL DOCUMENT // PROPERTY OF ANKUR GOYAL ADVISORY
+        </div>
+    </div>
+</body>
+</html>

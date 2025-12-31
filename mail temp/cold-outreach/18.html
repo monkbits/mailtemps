@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE ROTATING AXIS ANIMATION --- */
+        @keyframes rotate-pulse {
+            0% { transform: rotate(0deg) scale(1); opacity: 1; }
+            50% { transform: rotate(90deg) scale(1.2); opacity: 0.5; }
+            100% { transform: rotate(180deg) scale(1); opacity: 1; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #000000;
+        }
+
+        .wrapper {
+            max-width: 700px;
+            margin: 0 auto;
+            display: table;
+            width: 100%;
+            border-left: 1px solid #eeeeee;
+        }
+
+        /* --- THE AXIS SIDEBAR --- */
+        .sidebar {
+            display: table-cell;
+            width: 100px;
+            vertical-align: top;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .axis-icon {
+            font-size: 24px;
+            font-weight: 200;
+            display: inline-block;
+            animation: rotate-pulse 4s infinite linear;
+            margin-bottom: 50px;
+        }
+
+        .vertical-label {
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            font-size: 10px;
+            color: #cccccc;
+            font-weight: 700;
+        }
+
+        /* --- THE CORE CONTENT --- */
+        .content {
+            display: table-cell;
+            padding: 80px 60px;
+            vertical-align: top;
+            border-left: 1px solid #f0f0f0;
+        }
+
+        .meta-header {
+            font-family: monospace;
+            font-size: 11px;
+            color: #999;
+            margin-bottom: 60px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 0.8;
+            letter-spacing: -5px;
+            margin: 0 0 40px 0;
+        }
+
+        .headline-sub {
+            font-size: 20px;
+            font-weight: 400;
+            color: #666;
+            margin-bottom: 60px;
+            line-height: 1.4;
+        }
+
+        .letter-body {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #1a1a1a;
+            max-width: 450px;
+        }
+
+        /* --- THE "FLOATING BUTTON" --- */
+        .action-area {
+            margin-top: 60px;
+            border-top: 1px solid #000;
+            padding-top: 30px;
+        }
+
+        .link-btn {
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #000;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer {
+            margin-top: 100px;
+            font-size: 10px;
+            color: #ccc;
+            letter-spacing: 3px;
+        }
+
+        /* Mobile specific */
+        @media screen and (max-width: 600px) {
+            .sidebar { display: none; }
+            .content { padding: 40px 20px; border-left: none; }
+            h1 { font-size: 50px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+            <div class="axis-icon">+</div>
+            <div class="vertical-label">ARCHITECTURE</div>
+        </div>
+
+        <div class="content">
+            <div class="meta-header">Ref: AG.CORE.2026 // Status: Active</div>
+
+            <h1>Built<br>To<br>Last.</h1>
+
+            <p class="headline-sub">
+                Refining system complexity into <strong>operational excellence</strong>.
+            </p>
+
+            <div class="letter-body">
+                Hi [Client Name],<br><br>
+                Scale is often the enemy of speed. I help founders bridge that gap by re-engineering their core infrastructure to be lean, fast, and future-proof.<br><br>
+                If <strong>[Client Company]</strong> is ready for a technical audit that drives real ROI, we should talk.
+            </div>
+
+            <div class="action-area">
+                <a href="#" class="link-btn">
+                    View Methodology <span>&nbsp;&nbsp;&rarr;</span>
+                </a>
+            </div>
+
+            <div class="footer">
+                © 2026 ANKUR GOYAL ADVISORY // NEW DELHI
+            </div>
+        </div>
+    </div>
+</body>
+</html>

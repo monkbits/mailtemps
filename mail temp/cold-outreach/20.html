@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE BREATHING POWER INDICATOR --- */
+        @keyframes breathe {
+            0%, 100% { box-shadow: inset 0 0 5px rgba(37, 99, 235, 0.2), 0 0 2px rgba(37, 99, 235, 0.1); }
+            50% { box-shadow: inset 0 0 15px rgba(37, 99, 235, 0.6), 0 0 10px rgba(37, 99, 235, 0.4); }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #e0e5ec; /* Classic Neumorphic Base */
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #444;
+        }
+
+        .panel {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: #e0e5ec;
+            padding: 50px;
+            border-radius: 50px;
+            /* Neumorphic "Protruding" Surface */
+            box-shadow: 20px 20px 60px #bec3c9, -20px -20px 60px #ffffff;
+        }
+
+        /* --- THE INSET LOGO AREA --- */
+        .logo-well {
+            width: 60px; height: 60px;
+            border-radius: 50%;
+            background: #e0e5ec;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Neumorphic "Sunken" Hole */
+            box-shadow: inset 6px 6px 12px #bec3c9, inset -6px -6px 12px #ffffff;
+        }
+
+        .power-light {
+            width: 12px; height: 12px;
+            background: #2563eb;
+            border-radius: 50%;
+            animation: breathe 3s infinite ease-in-out;
+        }
+
+        h1 {
+            font-size: 50px;
+            font-weight: 900;
+            line-height: 0.9;
+            color: #2d3436;
+            margin: 0 0 30px 0;
+            letter-spacing: -2px;
+        }
+
+        /* --- TACTILE CONTENT CARD --- */
+        .content-plate {
+            padding: 30px;
+            border-radius: 30px;
+            background: #e0e5ec;
+            /* Subtle sunken plate for text */
+            box-shadow: inset 4px 4px 8px #bec3c9, inset -4px -4px 8px #ffffff;
+            margin-bottom: 40px;
+        }
+
+        .p-text {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #4b5563;
+        }
+
+        /* --- THE "SWITCH" BUTTON --- */
+        .btn-switch {
+            display: block;
+            text-align: center;
+            padding: 25px;
+            border-radius: 20px;
+            background: #e0e5ec;
+            color: #2563eb !important;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            /* High-definition protruding button */
+            box-shadow: 8px 8px 16px #bec3c9, -8px -8px 16px #ffffff;
+            transition: all 0.2s ease;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 10px;
+            color: #a3b1c6;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="panel">
+        <div class="logo-well">
+            <div class="power-light"></div>
+        </div>
+
+        <h1>Refined.<br>Robust.<br>Ready.</h1>
+
+        <div class="content-plate">
+            <p class="p-text">
+                Hi [Client Name],<br><br>
+                Complexity is noise. Efficiency is silence. I help <strong>[Client Company]</strong> find that silence by re-engineering systems to perform without effort.
+            </p>
+        </div>
+
+        <p class="p-text" style="padding: 0 10px 20px;">
+            My 2026 methodology focuses on <strong>zero-waste architecture</strong>. Let's discuss your next phase of scale.
+        </p>
+
+        <a href="#" class="btn-switch">Initialize Protocol</a>
+
+        <div class="footer">
+            ANKUR GOYAL // SYSTEM CONTROL // NEW DELHI
+        </div>
+    </div>
+</body>
+</html>

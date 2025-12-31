@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- PROGRESSIVE LOADING ANIMATION --- */
+        @keyframes tricolor-load {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f4f4f4; font-family: 'Inter', -apple-system, sans-serif; }
+
+        .republic-container {
+            max-width: 550px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #000;
+            position: relative;
+            box-shadow: 12px 12px 0px rgba(0, 0, 128, 0.05);
+        }
+
+        /* The Progress Bar */
+        .progress-container { height: 3px; width: 100%; background: #eee; overflow: hidden; }
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(to right, #FF9933, #ffffff, #138808);
+            animation: tricolor-load 2s ease-out forwards;
+        }
+
+        .header {
+            padding: 40px 40px 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .govt-tag {
+            font-family: monospace;
+            font-size: 9px;
+            font-weight: 800;
+            background: #000080; /* Navy Blue */
+            color: #fff;
+            padding: 4px 8px;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 900;
+            line-height: 0.95;
+            margin: 20px 0;
+            letter-spacing: -2px;
+            color: #000;
+        }
+
+        .message-body {
+            padding: 0 40px 40px 40px;
+            font-size: 17px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* THE B2B GRID */
+        .b2b-grid {
+            display: flex;
+            border-top: 1px solid #eee;
+            background: #fafafa;
+        }
+
+        .grid-item {
+            flex: 1;
+            padding: 20px;
+            border-right: 1px solid #eee;
+        }
+
+        .grid-label {
+            font-size: 9px;
+            font-weight: 800;
+            color: #94a3b8;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .grid-val {
+            font-size: 13px;
+            font-weight: 700;
+            color: #000;
+        }
+
+        /* ACTION FOOTER */
+        .action-footer {
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        .reply-btn {
+            display: block;
+            background: #000;
+            color: #fff !important;
+            padding: 18px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .legal {
+            margin-top: 20px;
+            font-size: 9px;
+            color: #bbb;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="republic-container">
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="header">
+            <div>
+                <span class="govt-tag">PVT LTD REGISTERED</span>
+                <h1>Digital India.<br>Your Business.</h1>
+            </div>
+        </div>
+
+        <div class="message-body">
+            This Republic Day, let’s upgrade your company’s presence. <br><br>
+            <b>We build your website.</b><br>
+            <b>We manage all your IT.</b><br><br>
+            Simple, professional, and reliable. 
+        </div>
+
+        <div class="b2b-grid">
+            <div class="grid-item">
+                <span class="grid-label">Service</span>
+                <span class="grid-val">Web + IT Ops</span>
+            </div>
+            <div class="grid-item" style="border-right: none;">
+                <span class="grid-label">Delivery</span>
+                <span class="grid-val">Pvt Ltd Secure</span>
+            </div>
+        </div>
+
+        <div class="action-footer">
+            <a href="mailto:yourname@email.com?subject=Republic Day B2B Inquiry" class="reply-btn">Reply "YES" to Connect</a>
+            <div class="legal">ANKUR GOYAL ADVISORY PVT LTD // CIN: [YOUR_CIN]</div>
+        </div>
+    </div>
+</body>
+</html>

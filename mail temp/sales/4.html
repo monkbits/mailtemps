@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- PIXEL TRACE ANIMATION --- */
+        @keyframes pixel-trace {
+            0% { left: 0; }
+            100% { left: 100%; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1a1a1a;
+        }
+
+        .email-container {
+            max-width: 650px;
+            margin: 40px auto;
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* The Animation Line */
+        .loading-line {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 2px;
+            background: #f0f0f0;
+        }
+        .pixel {
+            position: absolute;
+            top: 0; width: 40px; height: 2px;
+            background: #000;
+            animation: pixel-trace 4s infinite linear;
+        }
+
+        .hero {
+            padding: 80px 60px 40px 60px;
+        }
+
+        .sub-tag {
+            font-family: monospace;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #999;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -3px;
+            margin: 0;
+        }
+
+        /* --- THE SPLIT SERVICE PANEL --- */
+        .service-panel {
+            display: table;
+            width: 100%;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+
+        .panel-column {
+            display: table-cell;
+            width: 50%;
+            padding: 40px;
+            vertical-align: top;
+        }
+
+        .panel-column:first-child {
+            border-right: 1px solid #eee;
+        }
+
+        .panel-title {
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .panel-list {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #666;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .panel-list li::before {
+            content: "→ ";
+            color: #000;
+        }
+
+        /* --- THE MESSAGE --- */
+        .message-body {
+            padding: 50px 60px;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        .cta-box {
+            padding: 0 60px 60px 60px;
+        }
+
+        .btn-black {
+            display: inline-block;
+            background: #000;
+            color: #fff !important;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer {
+            padding: 40px 60px;
+            background: #fafafa;
+            font-size: 10px;
+            color: #bbb;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .panel-column { display: block; width: 100%; border-right: none !important; border-bottom: 1px solid #eee; }
+            h1 { font-size: 40px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="loading-line">
+            <div class="pixel"></div>
+        </div>
+
+        <div class="hero">
+            <span class="sub-tag">Digital Advisory // 2026</span>
+            <h1>Built to scale.<br>Managed to win.</h1>
+        </div>
+
+        <div class="service-panel">
+            <div class="panel-column">
+                <span class="panel-title">01 / The Build</span>
+                <ul class="panel-list">
+                    <li>Custom UI/UX Design</li>
+                    <li>High-Speed Core</li>
+                    <li>SEO Optimized</li>
+                </ul>
+            </div>
+            <div class="panel-column">
+                <span class="panel-title">02 / The Management</span>
+                <ul class="panel-list">
+                    <li>24/7 Monitoring</li>
+                    <li>Content Updates</li>
+                    <li>Security Patches</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="message-body">
+            Hi [Client Name],<br><br>
+            A great website isn't a "set and forget" project—it’s a living part of your business. <br><br>
+            I specialize in building high-performance websites for companies like <strong>[Client Company]</strong> and, more importantly, <strong>managing them entirely</strong> so you can focus on your core operations.
+        </div>
+
+        <div class="cta-box">
+            <a href="#" class="btn-black">Start the Transformation &rarr;</a>
+        </div>
+
+        <div class="footer">
+            ANKUR GOYAL // WEB ARCHITECTURE & MANAGEMENT // NEW DELHI
+        </div>
+    </div>
+</body>
+</html>

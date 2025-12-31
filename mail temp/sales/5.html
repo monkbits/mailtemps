@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE HORIZONTAL SCAN ANIMATION --- */
+        @keyframes scan-line {
+            0% { top: 0%; opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #fbfbfb; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #000;
+        }
+
+        .outer-frame {
+            max-width: 650px;
+            margin: 40px auto;
+            border: 1px solid #000;
+            background: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* The Blue Scan Line */
+        .scan-layer {
+            position: absolute;
+            left: 0; width: 100%; height: 1px;
+            background: #2563eb;
+            box-shadow: 0 0 10px #2563eb;
+            z-index: 10;
+            animation: scan-line 5s infinite linear;
+        }
+
+        /* --- THE LAYOUT --- */
+        .margin-label {
+            position: absolute;
+            right: 20px; top: 20px;
+            font-family: monospace;
+            font-size: 9px;
+            color: #999;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header {
+            padding: 80px 60px 40px 60px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        h1 {
+            font-size: 54px;
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -3px;
+            margin: 0;
+        }
+
+        .content {
+            padding: 60px;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* --- THE "MANAGED" STATS GRID --- */
+        .stats-grid {
+            display: table;
+            width: 100%;
+            border-top: 1px solid #000;
+            background: #fcfcfc;
+        }
+
+        .stat-box {
+            display: table-cell;
+            width: 33.3%;
+            padding: 30px 20px;
+            text-align: center;
+            border-right: 1px solid #f0f0f0;
+        }
+
+        .stat-val { font-family: monospace; font-size: 18px; font-weight: 700; color: #2563eb; display: block; }
+        .stat-lab { font-size: 10px; font-weight: 700; text-transform: uppercase; color: #999; }
+
+        /* --- ACTION --- */
+        .action-container {
+            padding: 40px 60px 60px 60px;
+            text-align: left;
+        }
+
+        .btn-modern {
+            display: inline-block;
+            background: #000;
+            color: #fff !important;
+            padding: 22px 45px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .footer {
+            padding: 20px 60px;
+            font-size: 9px;
+            color: #ccc;
+            border-top: 1px solid #f0f0f0;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer-frame">
+        <div class="scan-layer"></div>
+        <div class="margin-label">Status: Active_Link</div>
+
+        <div class="header">
+            <h1>Zero Lag.<br>Zero Hassle.</h1>
+        </div>
+
+        <div class="content">
+            <p>Hi [Client Name],</p>
+            
+            <p>Most business websites are liabilities—they are slow, outdated, and vulnerable. I turn your digital presence into an <strong>asset</strong>.</p>
+            
+            <p>I build high-performance websites for <strong>[Client Company]</strong> and provide end-to-end management. I handle the code, the hosting, and the daily updates. You handle the growth.</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="stat-val">99.9%</span>
+                <span class="stat-lab">Uptime</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-val">&lt; 1.2s</span>
+                <span class="stat-lab">Load Speed</span>
+            </div>
+            <div class="stat-box" style="border-right: none;">
+                <span class="stat-val">24/7</span>
+                <span class="stat-lab">Monitoring</span>
+            </div>
+        </div>
+
+        <div class="action-container">
+            <a href="#" class="btn-modern">Request a Draft Design</a>
+        </div>
+
+        <div class="footer">
+            ANKUR GOYAL SYSTEMS // FULL-STACK ARCHITECTURE // 2026_OUTREACH
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- NEURAL CIRCUIT ANIMATION --- */
+        @keyframes flow {
+            0% { transform: translateX(-100%) translateY(-100%); opacity: 0; }
+            50% { opacity: 0.7; }
+            100% { transform: translateX(200%) translateY(200%); opacity: 0; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #050505; 
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #ffffff;
+        }
+
+        .container { 
+            max-width: 600px; 
+            margin: 40px auto; 
+            background: #0a0a0a;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid #1a1a1a;
+            position: relative;
+        }
+
+        /* Animated Circuit Line */
+        .circuit-line {
+            position: absolute;
+            width: 200px; height: 2px;
+            background: linear-gradient(90deg, transparent, #6366f1, transparent);
+            top: 10%; left: 0;
+            transform: rotate(45deg);
+            animation: flow 6s infinite linear;
+            z-index: 0;
+        }
+
+        .header {
+            padding: 60px 50px 20px 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .system-status {
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 11px;
+            color: #6366f1; /* Electric Indigo */
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .status-blink {
+            width: 6px; height: 6px;
+            background: #6366f1;
+            border-radius: 50%;
+            margin-right: 10px;
+            box-shadow: 0 0 10px #6366f1;
+        }
+
+        h1 {
+            font-size: 52px;
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -3px;
+            margin: 0;
+            background: linear-gradient(180deg, #fff 0%, #444 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content {
+            padding: 20px 50px 60px 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 25px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .p-text {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #a1a1aa;
+        }
+
+        .highlight { color: #ffffff; font-weight: 600; }
+
+        /* --- THE COOL BUTTON --- */
+        .btn-neon {
+            display: inline-block;
+            background: #ffffff;
+            color: #000000 !important;
+            padding: 18px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 20px;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+        }
+
+        .footer {
+            padding: 30px 50px;
+            border-top: 1px solid #1a1a1a;
+            font-family: 'SF Mono', monospace;
+            font-size: 10px;
+            color: #444;
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="circuit-line"></div>
+        
+        <div class="header">
+            <div class="system-status">
+                <div class="status-blink"></div> ANKUR_GOYAL // LIVE_LINK
+            </div>
+            <h1>CODE.<br>SCALE.<br>SOLVE.</h1>
+        </div>
+
+        <div class="content">
+            <p class="p-text">Hi [Client Name],</p>
+            
+            <p class="p-text">Most companies scale by adding headcount. I help companies scale by <span class="highlight">optimizing architecture.</span></p>
+
+            <div class="glass-card">
+                <div style="font-family: monospace; color: #6366f1; font-size: 12px; margin-bottom: 8px;">// OPTIMIZATION_STRATEGY</div>
+                <div style="font-size: 15px; color: #efefef;">
+                    Converting legacy infrastructure into a high-throughput, low-latency engine. 
+                </div>
+            </div>
+
+            <p class="p-text">If your current system is hitting a ceiling, I can help you break it. I'm opening one slot for a <span class="highlight">deep-system refactor</span> this month.</p>
+
+            <a href="#" class="btn-neon">Initialize Protocol</a>
+        </div>
+
+        <div class="footer">
+            <div>REF: 2026-SYS-ARC</div>
+            <div>ANKURGOYAL.COM</div>
+        </div>
+    </div>
+</body>
+</html>

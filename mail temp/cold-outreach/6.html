@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- COOL HOLOGRAPHIC PULSE --- */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0px rgba(173, 255, 47, 0.4); }
+            100% { box-shadow: 0 0 0 20px rgba(173, 255, 47, 0); }
+        }
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #050505; 
+            color: #ffffff; 
+            font-family: 'Courier New', Courier, monospace; /* Coding vibe */
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper { 
+            max-width: 600px; 
+            margin: 40px auto; 
+            background: #000000; 
+            border: 1px solid #1a1a1a;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* The "Cool" Header */
+        .header {
+            padding: 60px 40px;
+            border-bottom: 1px solid #1a1a1a;
+            background: radial-gradient(circle at top right, #111, #000);
+            text-align: left;
+            position: relative;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #adff2f; /* Toxic Lime */
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        .brand-id {
+            font-size: 12px;
+            letter-spacing: 4px;
+            color: #adff2f;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .main-title {
+            font-size: 42px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-top: 20px;
+            color: #ffffff;
+            line-height: 0.9;
+        }
+
+        /* --- CONTENT AREA --- */
+        .content { padding: 50px 40px; }
+        
+        .code-block {
+            background: #0a0a0a;
+            border: 1px solid #1a1a1a;
+            padding: 20px;
+            margin: 30px 0;
+            color: #888;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .content p {
+            font-family: sans-serif; /* Cleaner for reading */
+            font-size: 16px;
+            line-height: 1.8;
+            color: #a0a0a0;
+        }
+
+        .highlight { color: #ffffff; font-weight: bold; }
+
+        /* The Button */
+        .action-btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #000000 !important;
+            padding: 18px 35px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .footer {
+            padding: 40px;
+            font-size: 10px;
+            color: #333;
+            border-top: 1px solid #1a1a1a;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="brand-id"><span class="status-dot"></span>Ankur Goyal // v.2026</div>
+            <div class="main-title">BUILD<br>TO<br>SCALE.</div>
+        </div>
+
+        <div class="content">
+            <p>Hi [Client Name],</p>
+            
+            <p>Most infrastructure is built to survive. <span class="highlight">Ours is built to dominate.</span></p>
+            
+            <p>I’ve been analyzing the tech stack at [Client Company]. There is a visible gap between your current throughput and your true potential. I bridge that gap using custom-engineered systems that favor <span class="highlight">speed over complexity.</span></p>
+
+            <div class="code-block">
+                // Optimization Report <br>
+                > Current Latency: Detected <br>
+                > Target Efficiency: +40% <br>
+                > Strategy: System Decoupling
+            </div>
+
+            <p>I am looking for one partner this quarter to execute a full system overhaul. If you are ready to move from legacy to leading-edge, we should talk.</p>
+
+            <a href="#" class="action-btn">Initialize Call</a>
+        </div>
+
+        <div class="footer">
+            SYSTEM ARCHITECT: ANKUR GOYAL <br>
+            LOCATION: 28.6139°

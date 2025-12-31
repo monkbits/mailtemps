@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE SEQUENCE PULSE ANIMATION --- */
+        @keyframes step-pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(37, 99, 235, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #f3f4f6; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #111827;
+        }
+
+        .main-wrapper {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #ffffff;
+            display: flex;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* --- THE LEFT GUTTER --- */
+        .gutter {
+            width: 80px;
+            background: #f9fafb;
+            border-right: 1px solid #e5e7eb;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 60px;
+        }
+
+        .step-num {
+            width: 32px; height: 32px;
+            background: #2563eb;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 80px;
+            position: relative;
+            animation: step-pulse 2s infinite;
+        }
+
+        /* --- CONTENT AREA --- */
+        .content {
+            flex: 1;
+            padding: 60px 50px;
+        }
+
+        .header-meta {
+            font-family: monospace;
+            font-size: 11px;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 0 0 40px 0;
+            letter-spacing: -1.5px;
+        }
+
+        .intro-p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #374151;
+            margin-bottom: 50px;
+        }
+
+        /* --- METRIC BLOCKS --- */
+        .action-card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            transition: transform 0.2s ease;
+        }
+
+        .card-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #2563eb;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .card-desc {
+            font-size: 14px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        .btn-launch {
+            display: inline-block;
+            background: #111827;
+            color: #fff !important;
+            padding: 16px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 11px;
+            color: #9ca3af;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="gutter">
+            <div class="step-num">01</div>
+            <div class="step-num" style="animation-delay: 0.5s;">02</div>
+            <div class="step-num" style="animation-delay: 1s;">03</div>
+        </div>
+
+        <div class="content">
+            <span class="header-meta">Sales Intel // New Operative</span>
+            <h1>Initialize<br>Success.</h1>
+
+            <p class="intro-p">
+                Welcome to the team, [Name]. We build systems that solve complexity. Your job is to show the world how we do it.
+            </p>
+
+            <div class="action-card">
+                <span class="card-label">Primary Objective</span>
+                <span class="card-title">Technical Deep-Dive</span>
+                <span class="card-desc">Complete the architecture walkthrough to understand our 2026 systems approach.</span>
+            </div>
+
+            <div class="action-card">
+                <span class="card-label">Toolkit Access</span>
+                <span class="card-title">CRM & Outreach Suite</span>
+                <span class="card-desc">Your credentials for Hubspot and Apollo have been provisioned.</span>
+            </div>
+
+            <div class="action-card">
+                <span class="card-label">Communication</span>
+                <span class="card-title">Slack & Internal Comms</span>
+                <span class="card-desc">Join the #sales-ops channel for real-time lead coordination.</span>
+            </div>
+
+            <a href="#" class="btn-launch">Open Command Center</a>
+
+            <div class="footer">
+                ANKUR GOYAL ADVISORY // INTERNAL ONBOARDING v2.1
+            </div>
+        </div>
+    </div>
+</body>
+</html>

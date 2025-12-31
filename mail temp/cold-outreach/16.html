@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE VERTICAL TRACER ANIMATION --- */
+        @keyframes line-grow {
+            0% { height: 0; }
+            100% { height: 100%; }
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #111111;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            display: table;
+            width: 100%;
+            position: relative;
+        }
+
+        /* --- LEFT SIDEBAR TRACER --- */
+        .sidebar {
+            display: table-cell;
+            width: 40px;
+            position: relative;
+            vertical-align: top;
+        }
+        .line-container {
+            position: absolute;
+            left: 20px; top: 60px;
+            width: 1px; height: 500px;
+            background-color: #f0f0f0;
+        }
+        .line-active {
+            position: absolute;
+            left: 0; top: 0;
+            width: 1px;
+            background-color: #000;
+            animation: line-grow 3s ease-out forwards;
+        }
+
+        /* --- MAIN CONTENT --- */
+        .main {
+            display: table-cell;
+            padding: 60px 40px 100px 20px;
+            vertical-align: top;
+        }
+
+        .system-id {
+            font-family: 'SF Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+        }
+        .blinker {
+            width: 4px; height: 4px;
+            background: #ff3b30; /* Alert Red */
+            border-radius: 50%;
+            margin-right: 8px;
+            animation: blink 1s infinite;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -2px;
+            margin: 0 0 30px 0;
+        }
+
+        .data-header {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #000;
+            display: inline-block;
+        }
+
+        .p-body {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* --- TECH SPECS GRID --- */
+        .specs {
+            margin: 40px 0;
+            border-top: 1px solid #f0f0f0;
+            border-bottom: 1px solid #f0f0f0;
+            padding: 20px 0;
+        }
+        .spec-row {
+            display: table;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+        .spec-key { display: table-cell; width: 40%; font-size: 12px; color: #999; text-transform: uppercase; }
+        .spec-val { display: table-cell; font-size: 14px; font-weight: 700; }
+
+        .btn-blueprint {
+            display: inline-block;
+            border: 1px solid #000;
+            padding: 15px 35px;
+            text-decoration: none;
+            color: #000 !important;
+            font-weight: 700;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 20px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 10px;
+            color: #ccc;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="line-container">
+                <div class="line-active"></div>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="system-id">
+                <div class="blinker"></div> ANKUR GOYAL ADVISORY // 2026.SYS
+            </div>
+
+            <h1>The systems <br>you build today, <br>define your 2030.</h1>
+
+            <div class="p-body">
+                Hi [Client Name],<br><br>
+                Complexity is a tax on your growth. I help organizations liquidate that debt by re-engineering systems for <strong>extreme performance.</strong>
+            </div>
+
+            <div class="data-header">System Metrics</div>
+            
+            <div class="specs">
+                <div class="spec-row">
+                    <div class="spec-key">Optimization Goal</div>
+                    <div class="spec-val">Low-Latency Infrastructure</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-key">Current Threshold</div>
+                    <div class="spec-val">Inferred Inefficiency > 22%</div>
+                </div>
+            </div>
+
+            <p class="p-body">
+                I am opening a private briefing window for [Client Company] to discuss architectural scaling. 
+            </p>
+
+            <a href="#" class="btn-blueprint">Access Methodology &rarr;</a>
+
+            <div class="footer">
+                EST. 2026 // NEW DELHI // PRIVATE RELEASE
+            </div>
+        </div>
+    </div>
+</body>
+</html>

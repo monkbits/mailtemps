@@ -1,0 +1,156 @@
+<style>
+    .pricing-section {
+        padding: 120px 8%;
+        background-color: #fff;
+        text-align: center;
+    }
+
+    .pricing-header {
+        margin-bottom: 80px;
+    }
+
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .price-card {
+        padding: 50px 40px;
+        border: 1px solid var(--accent);
+        border-radius: 4px;
+        text-align: left;
+        transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .price-card:hover {
+        border-color: var(--ink);
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+    }
+
+    /* Highlighted Plan */
+    .price-card.featured {
+        background: var(--paper);
+        border: 2px solid var(--navy);
+    }
+
+    .plan-name {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--navy);
+        margin-bottom: 10px;
+    }
+
+    .plan-cost {
+        font-size: 42px;
+        font-weight: 900;
+        margin-bottom: 15px;
+        color: var(--ink);
+    }
+
+    .plan-cost span {
+        font-size: 14px;
+        font-weight: 400;
+        color: #888;
+    }
+
+    .plan-features {
+        list-style: none;
+        margin: 30px 0 40px 0;
+        flex-grow: 1;
+    }
+
+    .plan-features li {
+        font-size: 14px;
+        padding: 12px 0;
+        border-bottom: 1px solid #f0f0f0;
+        color: #555;
+    }
+
+    .plan-features li::before {
+        content: "—";
+        margin-right: 10px;
+        color: var(--navy);
+        font-weight: 900;
+    }
+
+    .price-btn {
+        display: block;
+        text-align: center;
+        padding: 18px;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        border: 1px solid var(--ink);
+        transition: 0.3s;
+    }
+
+    .price-btn.solid {
+        background: var(--ink);
+        color: #fff !important;
+    }
+
+    .price-btn:hover {
+        background: var(--navy);
+        border-color: var(--navy);
+        color: #fff !important;
+    }
+</style>
+
+<section class="pricing-section" id="pricing">
+    <div class="pricing-header">
+        <span class="label">Investment Structure</span>
+        <h2>Transparent Tiers.</h2>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="price-card">
+            <div class="plan-name">The Build</div>
+            <div class="plan-cost">₹45k <span>/one-time</span></div>
+            <p style="font-size: 13px; color: #888;">Perfect for emerging businesses needing a solid foundation.</p>
+            <ul class="plan-features">
+                <li>Bespoke Custom Website</li>
+                <li>Mobile Optimized Design</li>
+                <li>Core SEO Setup</li>
+                <li>Handover Documentation</li>
+            </ul>
+            <a href="mailto:your@email.com?subject=Build Plan Inquiry" class="price-btn">Select Build</a>
+        </div>
+
+        <div class="price-card featured">
+            <div class="plan-name">Managed Growth</div>
+            <div class="plan-cost">₹12k <span>/month</span></div>
+            <p style="font-size: 13px; color: #888;">Complete IT oversight and active web management.</p>
+            <ul class="plan-features">
+                <li>Everything in Build Plan</li>
+                <li>24/7 Server Monitoring</li>
+                <li>Daily Security Backups</li>
+                <li>Monthly Content Updates</li>
+                <li>Priority Corporate Support</li>
+            </ul>
+            <a href="mailto:your@email.com?subject=Managed Growth Inquiry" class="price-btn solid">Most Selected</a>
+        </div>
+
+        <div class="price-card">
+            <div class="plan-name">Enterprise Ops</div>
+            <div class="plan-cost">Custom <span>/quoted</span></div>
+            <p style="font-size: 13px; color: #888;">Full-scale IT infrastructure for large-scale operations.</p>
+            <ul class="plan-features">
+                <li>Multi-System Integration</li>
+                <li>Private Cloud Deployment</li>
+                <li>Advanced Cybersecurity Audit</li>
+                <li>Dedicated Account Engineer</li>
+            </ul>
+            <a href="mailto:your@email.com?subject=Enterprise Inquiry" class="price-btn">Request Brief</a>
+        </div>
+    </div>
+</section>

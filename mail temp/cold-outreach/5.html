@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- THE 'SCANNER' ANIMATION --- */
+        @keyframes scan {
+            0% { left: -100%; opacity: 0; }
+            50% { opacity: 0.5; }
+            100% { left: 100%; opacity: 0; }
+        }
+
+        body { 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background-color: #ffffff; 
+            color: #111111; 
+        }
+
+        .wrapper { width: 100%; max-width: 650px; margin: 0 auto; padding: 60px 20px; }
+
+        /* --- LOGO AREA WITH SCANNER --- */
+        .header-nav {
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 20px;
+            margin-bottom: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scanner-line {
+            position: absolute;
+            bottom: -1px;
+            height: 1px;
+            width: 40%;
+            background: linear-gradient(to right, transparent, #000, transparent);
+            animation: scan 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+
+        .brand { font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+
+        /* --- CONTENT STRUCTURE --- */
+        .headline { font-size: 32px; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 30px; }
+        
+        .body-text { font-size: 17px; line-height: 1.6; color: #444; margin-bottom: 25px; }
+
+        /* --- TECH DATA BOX --- */
+        .data-grid {
+            display: border-box;
+            border: 1px solid #f0f0f0;
+            background: #fafafa;
+            padding: 24px;
+            margin: 40px 0;
+            font-family: 'SFMono-Regular', Consolas, monospace;
+        }
+
+        .data-label { color: #888; font-size: 12px; text-transform: uppercase; margin-bottom: 8px; }
+        .data-value { font-size: 18px; color: #000; font-weight: 600; }
+
+        .cta-link {
+            font-size: 16px;
+            font-weight: 600;
+            color: #000;
+            text-decoration: none;
+            border-bottom: 2px solid #000;
+            padding-bottom: 4px;
+            transition: all 0.3s;
+        }
+
+        .footer { margin-top: 80px; font-size: 12px; color: #aaa; border-top: 1px solid #f0f0f0; padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header-nav">
+            <div class="brand">Ankur Goyal / <span style="font-weight: 300;">Advisory</span></div>
+            <div class="scanner-line"></div>
+        </div>
+
+        <div class="headline">
+            System complexity is <br>a choice.
+        </div>
+
+        <div class="body-text">
+            Hi [Client Name],
+            <br><br>
+            Most organizations scale by adding layers. I help companies scale by removing them. 
+            <br><br>
+            By auditing the intersection of your data and your infrastructure, I identify the bottlenecks that standard monitoring misses. It's about moving from <strong>reactive troubleshooting</strong> to <strong>proactive architecture</strong>.
+        </div>
+
+        <div class="data-grid">
+            <div class="data-label">Targeted Outcome</div>
+            <div class="data-value">> Latency Reduction: 40%<br>> Resource Efficiency: +25%</div>
+        </div>
+
+        <div class="body-text">
+            I am working with a select group of partners for the 2026 roadmap. If you are looking to refine your system performance, I would like to start a conversation.
+        </div>
+
+        <div style="margin-top: 40px;">
+            <a href="#" class="cta-link">Review Technical Methodology &rarr;</a>
+        </div>
+
+        <div class="footer">
+            ANKUR GOYAL ADVISORY <br>
+            High-Performance Systems Architecture <br><br>
+            Sent from New Delhi // [Date]
+        </div>
+    </div>
+</body>
+</html>

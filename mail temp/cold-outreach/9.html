@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- RADAR PULSE ANIMATION --- */
+        @keyframes radar {
+            0% { transform: scale(0.5); opacity: 1; }
+            100% { transform: scale(3); opacity: 0; }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1a1a1a;
+        }
+
+        .wrapper { 
+            max-width: 650px; 
+            margin: 40px auto; 
+            border: 1px solid #e5e5e5;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- TOP STATUS BAR --- */
+        .status-bar {
+            padding: 15px 30px;
+            border-bottom: 1px solid #e5e5e5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fafafa;
+        }
+
+        .radar-box {
+            position: relative;
+            width: 12px; height: 12px;
+            background: #000;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .radar-wave {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border: 1px solid #000;
+            border-radius: 50%;
+            animation: radar 2s infinite cubic-bezier(0.21, 0.53, 0.56, 0.8);
+        }
+
+        .metadata {
+            font-family: 'SF Mono', 'Courier New', monospace;
+            font-size: 10px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- MAIN HERO --- */
+        .hero {
+            padding: 60px 50px 30px 50px;
+        }
+
+        .brand-slug {
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 0;
+            letter-spacing: -1.5px;
+            color: #000;
+        }
+
+        /* --- CONTENT BODY --- */
+        .content {
+            padding: 30px 50px 60px 50px;
+        }
+
+        .p-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        /* --- TECHNICAL SIDEBAR CONTENT --- */
+        .spec-container {
+            border-left: 2px solid #000;
+            padding-left: 25px;
+            margin: 40px 0;
+        }
+
+        .spec-item {
+            margin-bottom: 15px;
+        }
+
+        .spec-label {
+            font-size: 11px;
+            color: #999;
+            text-transform: uppercase;
+            font-family: monospace;
+        }
+
+        .spec-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .btn-modern {
+            background-color: #000;
+            color: #fff !important;
+            padding: 18px 40px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer {
+            padding: 30px 50px;
+            border-top: 1px solid #e5e5e5;
+            background-color: #fafafa;
+            font-size: 10px;
+            color: #bbb;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="status-bar">
+            <div class="metadata">Ref: AG-2026-SYS</div>
+            <div style="display: flex; align-items: center;">
+                <span class="metadata" style="margin-right: 10px;">System Active</span>
+                <div class="radar-box"><div class="radar-wave"></div></div>
+            </div>
+        </div>
+
+        <div class="hero">
+            <span class="brand-slug">ANKUR GOYAL ADVISORY</span>
+            <h1>High Frequency <br>Systems Architecture.</h1>
+        </div>
+
+        <div class="content">
+            <p class="p-text">Hi [Client Name],</p>
+            
+            <p class="p-text">Speed is a technical requirement, not a luxury. When systems scale, the gap between "working" and "optimized" becomes the difference between growth and stagnation.</p>
+            
+            <div class="spec-container">
+                <div class="spec-item">
+                    <div class="spec-label">Methodology</div>
+                    <div class="spec-value">Zero-Latency Integration</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-label">2026 Objective</div>
+                    <div class="spec-value">Technical Debt Liquidation</div>
+                </div>
+            </div>
+
+            <p class="p-text">I partner with [Client Company] to re-engineer core workflows from the hardware level up. No fluff—just high-performance infrastructure.</p>
+
+            <a href="#" class="btn-modern">Download Briefing PDF</a>
+        </div>
+
+        <div class="footer">
+            CONFIDENTIAL // DO NOT DISTRIBUTE <br>
+            DESIGNED BY ANKUR GOYAL SYSTEMS <br>
+            2025 ALL RIGHTS RESERVED
+        </div>
+    </div>
+</body>
+</html>

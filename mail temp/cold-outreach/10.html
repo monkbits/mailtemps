@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* --- SUBTLE AURA PULSE (Does not distract from text) --- */
+        @keyframes aura-breath {
+            0% { opacity: 0.05; transform: scale(1); }
+            50% { opacity: 0.15; transform: scale(1.1); }
+            100% { opacity: 0.05; transform: scale(1); }
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #111827; /* Deep Slate for better readability than pure black */
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper { 
+            max-width: 640px; 
+            margin: 0 auto; 
+            padding: 60px 40px; 
+        }
+
+        /* --- LOGO AREA --- */
+        .header {
+            position: relative;
+            margin-bottom: 80px;
+        }
+
+        .aura {
+            position: absolute;
+            top: -20px; left: -20px;
+            width: 60px; height: 60px;
+            background: #2563eb;
+            filter: blur(30px);
+            border-radius: 50%;
+            animation: aura-breath 4s infinite ease-in-out;
+            z-index: -1;
+        }
+
+        .brand-logo {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #111827;
+        }
+
+        /* --- READABILITY FOCUS --- */
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.04em;
+            margin: 0 0 40px 0;
+            color: #000000;
+        }
+
+        .intro-lead {
+            font-size: 22px;
+            line-height: 1.5;
+            color: #374151;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .body-copy {
+            font-size: 18px; /* Increased for readability */
+            line-height: 1.8; /* Increased for breathing room */
+            color: #4b5563;
+            margin-bottom: 30px;
+        }
+
+        /* --- THE ACTION CARD --- */
+        .feature-card {
+            background-color: #f9fafb;
+            border-radius: 16px;
+            padding: 32px;
+            margin: 40px 0;
+            border: 1px solid #f3f4f6;
+        }
+
+        .card-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #2563eb;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .card-content {
+            font-size: 18px;
+            font-weight: 500;
+            color: #111827;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #111827;
+            color: #ffffff !important;
+            padding: 18px 36px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        .footer {
+            margin-top: 100px;
+            padding-top: 40px;
+            border-top: 1px solid #f3f4f6;
+            font-size: 14px;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="aura"></div>
+            <div class="brand-logo">Ankur Goyal / Systems</div>
+        </div>
+
+        <h1>Complexity is the enemy of execution.</h1>
+
+        <p class="intro-lead">
+            Standard IT consulting solves problems by adding more software. We solve them by adding more <strong>clarity</strong>.
+        </p>
+
+        <p class="body-copy">
+            Hi [Client Name],
+            <br><br>
+            I’ve been reviewing the infrastructure at <strong>[Client Company]</strong>. In my experience, technical friction isn't usually a lack of tools—it's a lack of architectural alignment.
+        </p>
+
+        <div class="feature-card">
+            <span class="card-title">The Objective</span>
+            <div class="card-content">
+                To streamline your core deployment pipeline and reduce operational latency by a measurable 30% within 90 days.
+            </div>
+        </div>
+
+        <p class="body-copy">
+            I work as a dedicated architect for a small number of firms each year. I’d like to discuss how we can refine your systems for the next stage of your growth.
+        </p>
+
+        <a href="#" class="button">Review My Methodology</a>
+
+        <div class="footer">
+            &copy; 2026 Ankur Goyal Advisory. <br>
+            Private Systems Engineering. New Delhi.
+        </div>
+    </div>
+</body>
+</html>

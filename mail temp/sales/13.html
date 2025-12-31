@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- CONNECTION RIPPLE ANIMATION --- */
+        @keyframes ripple {
+            0% { box-shadow: 0 0 0 0px rgba(0, 0, 0, 0.2); }
+            100% { box-shadow: 0 0 0 20px rgba(0, 0, 0, 0); }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f4f4f4; font-family: 'Inter', sans-serif; }
+
+        .brief-card {
+            max-width: 520px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #1a1a1a;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* SIDE TAB */
+        .tab {
+            position: absolute;
+            top: 0; left: 0;
+            width: 5px; height: 100%;
+            background: #000;
+        }
+
+        .header {
+            padding: 40px 40px 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .call-indicator {
+            width: 12px; height: 12px;
+            background: #000;
+            border-radius: 50%;
+            animation: ripple 2s infinite;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 0;
+            letter-spacing: -1.5px;
+        }
+
+        .body-text {
+            padding: 0 40px 30px 40px;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* THE "ACTION BAR" */
+        .action-bar {
+            background: #fafafa;
+            border-top: 1px solid #eee;
+            padding: 30px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .reply-btn {
+            background: #000;
+            color: #fff !important;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 2px;
+        }
+
+        .time-slot {
+            font-family: monospace;
+            font-size: 10px;
+            color: #999;
+            text-align: right;
+        }
+
+        .label-sm {
+            font-size: 9px;
+            font-weight: 800;
+            color: #bbb;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="brief-card">
+        <div class="tab"></div>
+        
+        <div class="header">
+            <div>
+                <span class="label-sm">Memo: Website Management</span>
+                <h1>Direct Line.</h1>
+            </div>
+            <div class="call-indicator"></div>
+        </div>
+
+        <div class="body-text">
+            Hi [Name],<br><br>
+            I’m looking to take over the <strong>build and management</strong> of [Company]'s website so you never have to worry about uptime or updates again.<br><br>
+            <strong>Are you open for a 5-minute brief tomorrow?</strong>
+        </div>
+
+        <div class="action-bar">
+            <a href="mailto:yourname@email.com?subject=Re: Website Brief" class="reply-btn">Reply "Yes"</a>
+            
+            <div class="time-slot">
+                AVAILABILITY:<br>
+                10AM — 2PM IST
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- SOVEREIGN GLOW ANIMATION --- */
+        @keyframes steady-pulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f0f2f5; font-family: 'Inter', -apple-system, sans-serif; }
+
+        .sovereign-card {
+            max-width: 550px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-top: 6px solid #000080; /* Navy Blue Anchor */
+            position: relative;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.1);
+        }
+
+        /* Official Stamp */
+        .official-stamp {
+            position: absolute;
+            top: 30px; right: 30px;
+            width: 80px; height: 80px;
+            border: 2px solid #FF9933;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 8px;
+            font-weight: 900;
+            color: #FF9933;
+            text-transform: uppercase;
+            transform: rotate(15deg);
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+
+        .content-padding { padding: 60px 50px 40px 50px; }
+
+        .cin-heading {
+            font-family: monospace;
+            font-size: 10px;
+            font-weight: 700;
+            color: #94a3b8;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 44px;
+            font-weight: 900;
+            line-height: 0.9;
+            margin: 0 0 30px 0;
+            letter-spacing: -2px;
+            color: #000080; /* Navy Blue for authority */
+        }
+
+        .executive-summary {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #334155;
+            margin-bottom: 40px;
+            border-left: 2px solid #138808; /* Green Prosperity Line */
+            padding-left: 25px;
+        }
+
+        .executive-summary b { color: #000; }
+
+        /* ACTION SECTION */
+        .action-tray {
+            background: #f8fafc;
+            padding: 30px 50px;
+            text-align: left;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #000080;
+            color: #ffffff !important;
+            padding: 18px 35px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 2px;
+        }
+
+        /* Tricolor Pulse Line */
+        .pulse-line {
+            height: 3px;
+            width: 100%;
+            background: linear-gradient(to right, #FF9933, #ffffff, #138808);
+            animation: steady-pulse 3s infinite ease-in-out;
+        }
+
+        .footer-legal {
+            padding: 20px 50px;
+            font-family: monospace;
+            font-size: 9px;
+            color: #94a3b8;
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="sovereign-card">
+        <div class="official-stamp">Registered<br>Pvt. Ltd.<br>2026</div>
+
+        <div class="content-padding">
+            <span class="cin-heading">Institutional Outreach</span>
+            <h1>Digital<br>Sovereignty.</h1>
+
+            <div class="executive-summary">
+                Happy Republic Day. <br><br>
+                Your business deserves a powerful digital presence. <b>We build your website</b> and <b>manage your entire IT system</b> so you can focus on growth.
+            </div>
+        </div>
+
+        <div class="action-tray">
+            <a href="mailto:yourname@email.com?subject=B2B: Website Infrastructure" class="cta-button">Connect With Us</a>
+            <p style="font-size: 11px; color: #64748b; margin-top: 15px;">Reply "YES" to schedule a 5-minute call.</p>
+        </div>
+
+        <div class="footer-legal">
+            ANKUR GOYAL ADVISORY PRIVATE LIMITED // CIN: [YOUR_CIN]
+        </div>
+        
+        <div class="pulse-line"></div>
+    </div>
+</body>
+</html>

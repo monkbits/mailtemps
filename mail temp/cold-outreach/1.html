@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <style>
+        /* --- HIGH-END CSS FALLING RIBBON ANIMATION --- */
+        @keyframes fall {
+            0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(200px) rotate(360deg); opacity: 0; }
+        }
+
+        .ribbon-container {
+            position: relative;
+            height: 120px; /* Short height for professional look */
+            background: #0f172a; /* Dark Analytics Blue */
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .ribbon {
+            position: absolute;
+            width: 6px;
+            height: 15px;
+            top: -20px;
+            border-radius: 2px;
+        }
+
+        /* Targeted Animation for modern clients */
+        @media screen and (-webkit-min-device-pixel-ratio:0) {
+            .r1 { left: 10%; background: #10b981; animation: fall 3s infinite linear; }
+            .r2 { left: 30%; background: #3b82f6; animation: fall 4s infinite linear; animation-delay: 1s; }
+            .r3 { left: 50%; background: #10b981; animation: fall 3.5s infinite linear; animation-delay: 0.5s; }
+            .r4 { left: 70%; background: #3b82f6; animation: fall 4.5s infinite linear; animation-delay: 2s; }
+            .r5 { left: 90%; background: #10b981; animation: fall 3.2s infinite linear; animation-delay: 1.5s; }
+        }
+
+        /* --- EMAIL STRUCTURE --- */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8fafc; }
+        .wrapper { width: 100%; table-layout: fixed; background-color: #f8fafc; padding-bottom: 40px; }
+        .main { background-color: #ffffff; max-width: 600px; margin: 0 auto; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        
+        .content { padding: 40px; color: #334155; line-height: 1.6; }
+        .header-text { color: #ffffff; padding: 30px 20px 10px 20px; font-size: 24px; font-weight: bold; }
+        
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #10b981; /* Enerlogs Green */
+            color: #ffffff !important;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .footer { padding: 20px; font-size: 12px; color: #94a3b8; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main">
+            
+            <div class="ribbon-container">
+                <div class="ribbon r1"></div>
+                <div class="ribbon r2"></div>
+                <div class="ribbon r3"></div>
+                <div class="ribbon r4"></div>
+                <div class="ribbon r5"></div>
+                
+                <div class="header-text">
+                    Enerlogs Analytics
+                </div>
+            </div>
+
+            <div class="content">
+                <p>Hi [Client Name],</p>
+                
+                <p>I noticed [Client Company] has been expanding its infrastructure recently. Usually, with that growth comes a "data fog"—where log files grow massive, but actionable insights disappear.</p>
+                
+                <p>At <strong>Enerlogs Analytics</strong>, we specialize in clearing that fog. We help IT teams transform complex system logs into clear roadmaps for <strong>cost reduction</strong> and <strong>operational efficiency</strong>.</p>
+                
+                <p>Specifically, we’ve helped companies like yours:
+                    <ul>
+                        <li>Identify "zombie" resources wasting compute budget.</li>
+                        <li>Predict system bottlenecks before they impact users.</li>
+                        <li>Automate log auditing for 100% compliance.</li>
+                    </ul>
+                </p>
+
+                <p>Would you be open to a 10-minute chat next week to see how we can optimize your current log environment?</p>
+
+                <a href="https://enerlogs.com/meeting" class="button">Schedule a Discovery Call</a>
+
+                <p style="margin-top: 30px;">Best regards,<br>
+                <strong>[Your Name]</strong><br>
+                <span style="color: #64748b; font-size: 14px;">[Your Title] | Enerlogs Analytics</span></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            &copy; 2025 Enerlogs Analytics. All rights reserved.<br>
+            [Your Office Address]
+        </div>
+    </div>
+</body>
+</html>

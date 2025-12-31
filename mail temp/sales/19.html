@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <style>
+        /* --- SECURITY SEAL ROTATION --- */
+        @keyframes seal-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        body { margin: 0; padding: 20px; background-color: #f3f4f6; font-family: 'Inter', -apple-system, sans-serif; }
+
+        .trust-card {
+            max-width: 550px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 2px solid #000;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 20px 20px 0px rgba(0,0,0,0.05);
+        }
+
+        /* Top Bar with Registration */
+        .reg-bar {
+            background: #000;
+            color: #fff;
+            padding: 12px 30px;
+            font-family: monospace;
+            font-size: 10px;
+            letter-spacing: 2px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .seal {
+            width: 14px; height: 14px;
+            border: 1px dashed #fff;
+            border-radius: 50%;
+            animation: seal-spin 10s infinite linear;
+        }
+
+        /* Header Section */
+        .header {
+            padding: 50px 50px 20px 50px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        h1 { font-size: 44px; font-weight: 900; line-height: 0.9; margin: 0; letter-spacing: -2px; color: #000; }
+
+        /* The Simple Message */
+        .message-box { padding: 40px 50px; }
+
+        .message-text {
+            font-size: 19px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .message-text b { color: #000; }
+
+        /* The Action */
+        .action-area { padding: 0 50px 50px 50px; }
+
+        .btn-trust {
+            display: block;
+            background: #000;
+            color: #fff !important;
+            text-align: center;
+            padding: 22px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .legal-footer {
+            padding: 20px 50px;
+            background: #fafafa;
+            border-top: 1px solid #eee;
+            font-size: 10px;
+            color: #999;
+            text-align: left;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="trust-card">
+        <div class="reg-bar">
+            <span>GOVT. REGISTERED PRIVATE LIMITED</span>
+            <div class="seal"></div>
+        </div>
+
+        <div class="header">
+            <h1>Official<br>Deployment.</h1>
+        </div>
+
+        <div class="message-box">
+            <div class="message-text">
+                Your business needs a professional website.<br><br>
+                <b>We build it for you.</b><br>
+                <b>We manage it for you.</b><br><br>
+                With the trust and security of a <b>Registered Private Limited Company</b>, we handle all your website and IT needs.
+            </div>
+        </div>
+
+        <div class="action-area">
+            <a href="mailto:yourname@email.com?subject=Website Inquiry" class="btn-trust">Reply "YES" for a 5-Min Call</a>
+        </div>
+
+        <div class="legal-footer">
+            ANKUR GOYAL ADVISORY PRIVATE LIMITED // CIN: [YOUR_CIN_HERE]
+        </div>
+    </div>
+</body>
+</html>
